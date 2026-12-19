@@ -1,0 +1,19 @@
+{
+ "generated_at": "2026-12-19T11:08:38Z",
+ "status": "ok",
+ "components": {
+  "web": {
+   "status": "ok",
+   "uptime_pct_90d": 100.0
+  },
+  "db": {
+   "status": "ok",
+   "uptime_pct_90d": 100.0
+  },
+  "ota": {
+   "status": "ok",
+   "uptime_pct_90d": 100.0
+  }
+ },
+ "incidents": []
+}
